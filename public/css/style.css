@@ -103,7 +103,7 @@ img#mypic {
 /* Landing spans flow statically on mobile (positioned in larger breakpoints) */
 #i-am,
 #my-experiences,
-#and-my-thoughts {
+#and-thoughts {
 	position: static;
 }
 
@@ -186,7 +186,7 @@ img#mypic {
 
 #overlay-iam,
 #overlay-imyexp,
-#overlay-mythoughts {
+#overlay-thoughts {
 	position: static;
 }
 
@@ -351,7 +351,7 @@ div li {
 }
 
 /* =================================
-   AND MY THOUGHTS PAGE
+   AND THOUGHTS PAGE
    ================================= */
 
 /* Filter icon sits just left of the hamburger. It takes the hamburger's
@@ -662,7 +662,7 @@ div li {
 		top: 15vw;
 	}
 
-	#and-my-thoughts {
+	#and-thoughts {
 		position: absolute;
 		right: 4vw;
 		top: 18vw;
@@ -680,7 +680,7 @@ div li {
 		top: 28vw;
 	}
 
-	#overlay-mythoughts {
+	#overlay-thoughts {
 		position: absolute;
 		right: 0vw;
 		top: 42vw;
@@ -759,7 +759,7 @@ div li {
 		top: auto;
 	}
 
-	#and-my-thoughts {
+	#and-thoughts {
 		position: absolute;
 		right: auto;
 		top: auto;
@@ -777,7 +777,7 @@ div li {
 		top: auto;
 	}
 
-	#overlay-mythoughts {
+	#overlay-thoughts {
 		position: absolute;
 		right: auto;
 		top: auto;
@@ -862,7 +862,7 @@ div li {
 		top: auto;
 	}
 
-	#and-my-thoughts {
+	#and-thoughts {
 		position: absolute;
 		right: auto;
 		top: auto;
@@ -880,7 +880,7 @@ div li {
 		top: auto;
 	}
 
-	#overlay-mythoughts {
+	#overlay-thoughts {
 		position: absolute;
 		right: auto;
 		top: auto;

@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
-// Project cards on and-my-thoughts.html: a short "what is it" summary per project.
+// Project cards on and-thoughts.html: a short "what is it" summary per project.
 const projects = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
   schema: z.object({
@@ -13,7 +13,7 @@ const projects = defineCollection({
   }),
 });
 
-// Long-form posts: a preview card on and-my-thoughts.html, full text at /thoughts/<id>.html.
+// Long-form posts: a preview card on and-thoughts.html, full text at /thoughts/<id>.html.
 const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
