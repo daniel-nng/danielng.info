@@ -4,6 +4,10 @@ description: "Two dream walkers, one very ordinary sleeper, and an agent who has
 quote: "When we wake up, are we living our own dreams or someone else’s?"
 date: 2026-10-21
 ---
+*Disclaimer: All events and persons in this story are fictional. No part of this story is based on one person, known events, or unknown events in our knowable universe.*
+
+* * *
+
 ‘Have you lost your mind?’ asked Xiayla.
 
 ‘No—I mean, not right now, once before, but not now,’ said Travis.
@@ -269,5 +273,3 @@ I haven’t seen the moon in years, well, at least from my own eyes. I’ve seen
 * * *
 
 *Note from the author: This story was written after a long period of bad sleep and sleep paralysis nightmares. I don't find any of the characters relatable to me, in fact I wanted them to be as far away as possible from me. The story really is about how we are influenced in our lives even from events that happen without our knowledge. How are we changed by that? How do we grow from that? This is only a part 1 but I'm continuing on Substack.*
-
-*Disclaimer: All events and persons in this story are fictional. No part of this story is based on one person, known events, or unknown events in our knowable universe.*

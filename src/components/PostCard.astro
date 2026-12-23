@@ -7,7 +7,7 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { title, description, date, draft } = entry.data;
+const { title, description, quote, date, draft } = entry.data;
 ---
 <div class="row justify-content-md-center thoughtsEntry" data-type="post" data-year={date.getUTCFullYear()}>
     <div class="col-md-8 cardCenter">
@@ -17,7 +17,7 @@ const { title, description, date, draft } = entry.data;
                 Blog post · <time datetime={date.toISOString().slice(0, 10)}>{formatMonthYear(date)}</time>
                 {draft && <span class="draftLabel">Draft</span>}
             </p>
-            <p>{description}</p>
+            <p>{quote ?? description}</p>
             <p><a href={`/thoughts/${entry.id}.html`} class="linkstyling">Read the full post</a></p>
         </div>
     </div>

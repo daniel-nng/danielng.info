@@ -3,7 +3,7 @@ export const pages = [
   { path: '/', title: 'DanielNG', nav: false },
   { path: '/i-am.html', title: 'DanielNG', nav: true },
   { path: '/my-experiences.html', title: 'DanielNG', nav: true },
-  { path: '/and-my-thoughts.html', title: 'DanielNG', nav: true },
+  { path: '/and-thoughts.html', title: 'DanielNG', nav: true },
   { path: '/privacy.html', title: 'Privacy | DanielNG', nav: true },
   { path: '/error.html', title: 'Oops! Error', nav: false },
 ];
