@@ -1,6 +1,7 @@
 ---
 title: "Project Metamorpheus"
 description: "Two dream walkers, one very ordinary sleeper, and an agent who has been under for 111 hours."
+quote: "When we wake up, are we living our own dreams or someone else’s?"
 date: 2026-10-21
 ---
 ‘Have you lost your mind?’ asked Xiayla.
