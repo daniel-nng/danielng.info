@@ -121,3 +121,13 @@ test('unknown URL serves the error page', async ({ page }) => {
   await page.goto('/this-page-does-not-exist');
   await expect(page.getByRole('heading', { name: 'Oops! Page Not Found' })).toBeVisible();
 });
+
+// Short links for social profiles (public/<name>/index.html) forward to the home page
+// with UTM tags, and Analytics.astro then strips the tags from the address bar.
+for (const name of ['li', 'ig', 'ss', 'gh']) {
+  test(`short link /${name} lands on a clean home page URL`, async ({ page }) => {
+    await page.goto(`/${name}`);
+    await page.waitForURL((url) => url.pathname === '/' && !url.search.includes('utm_'));
+    expect(new URL(page.url()).search).toBe('');
+  });
+}

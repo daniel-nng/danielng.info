@@ -6,7 +6,17 @@
 ---
 <script is:inline>
   (function () {
-    if (navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1' || !screen.width) return;
+    // Drop utm_* tags from the address bar (after the view beacon has read them), so a
+    // copied link is clean. Runs even when tracking is skipped.
+    function stripTags() {
+      var u = new URL(location.href), had = false;
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); had = true; }
+      });
+      if (had) try { history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (err) {}
+    }
+
+    if (navigator.webdriver || navigator.globalPrivacyControl || navigator.doNotTrack === '1' || !screen.width) { stripTags(); return; }
 
     function send(e, fields) {
       fields.e = e;
@@ -41,6 +51,7 @@
         if (q.get(k[1])) fields[k[0]] = q.get(k[1]).slice(0, 100);
       });
       send('view', fields);
+      stripTags();
     }
 
     function trackScroll() {
