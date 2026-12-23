@@ -99,7 +99,7 @@ for (const vp of viewports) {
 }
 
 test('résumé PDF downloads', async ({ request }) => {
-  const res = await request.get('/images/DNG%20Resumev8.pdf');
+  const res = await request.get('/images/DNG%20Resumev10.pdf');
   expect(res.status()).toBe(200);
   expect(res.headers()['content-type']).toContain('pdf');
 });
