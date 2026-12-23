@@ -264,3 +264,7 @@ She smirked. “See, you’ve been down here so long you didn’t even know he�
 I froze. I don’t give a flying pigeon about the sun, but I love the moon.
 
 I haven’t seen the moon in years, well, at least from my own eyes. I’ve seen it in my head plenty of times. The soft milky glow above isn’t the same through someone else’s view. I’ve seen it in Ukraine 26 times in the last year. It doesn’t quite look the same through a soldier’s tired eyes of their shaken mind.
+
+* * *
+
+*Note from the author: This story was written after a long period of bad sleep and sleep paralysis nightmares. I don't find any of the characters relatable to me, in fact I wanted them to be as far away as possible from me. The story really is about how we are influenced in our lives even from events that happen without our knowledge or decisions made without our consent. How are we changed by that? How do we grow from that? This is only a part 1 but I'm continuing on Substack.*
