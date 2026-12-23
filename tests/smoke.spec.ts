@@ -124,7 +124,7 @@ test('unknown URL serves the error page', async ({ page }) => {
 
 // Short links for social profiles (public/<name>/index.html) forward to the home page
 // with UTM tags, and Analytics.astro then strips the tags from the address bar.
-for (const name of ['li', 'ig', 'ss', 'gh']) {
+for (const name of ['li', 'ig', 'ss', 'gh', 'hf']) {
   test(`short link /${name} lands on a clean home page URL`, async ({ page }) => {
     await page.goto(`/${name}`);
     await page.waitForURL((url) => url.pathname === '/' && !url.search.includes('utm_'));
