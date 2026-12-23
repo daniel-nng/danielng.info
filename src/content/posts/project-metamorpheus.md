@@ -269,3 +269,5 @@ I haven’t seen the moon in years, well, at least from my own eyes. I’ve seen
 * * *
 
 *Note from the author: This story was written after a long period of bad sleep and sleep paralysis nightmares. I don't find any of the characters relatable to me, in fact I wanted them to be as far away as possible from me. The story really is about how we are influenced in our lives even from events that happen without our knowledge. How are we changed by that? How do we grow from that? This is only a part 1 but I'm continuing on Substack.*
+
+*Disclaimer: All events and persons in this story are fictional. No part of this story is based on one person, known events, or unknown events in our knowable universe.*
