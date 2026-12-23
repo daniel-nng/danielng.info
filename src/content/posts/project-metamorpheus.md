@@ -264,37 +264,3 @@ She smirked. “See, you’ve been down here so long you didn’t even know he�
 I froze. I don’t give a flying pigeon about the sun, but I love the moon.
 
 I haven’t seen the moon in years, well, at least from my own eyes. I’ve seen it in my head plenty of times. The soft milky glow above isn’t the same through someone else’s view. I’ve seen it in Ukraine 26 times in the last year. It doesn’t quite look the same through a soldier’s tired eyes of their shaken mind.
-
-* * *
-
-Back in Capitol Hill, Travis and Xiayla are checking in on Jaden.
-
-“I was reading a thread today about how some people have found a way to walk in animals’ minds,” said Travis.
-
-Xiayla scoffed, “That’s bullshit, there ain’t no way.”
-
-“No seriously they found it through a near accident while tripping next to their dog.”
-
-“Oh then yeah, I could see that working. How do you think the dog feels?”
-
-Travis shrugged, “Probably the same way it feels to be stepped through. Has that ever happened to you?”
-
-“Nah, I got a stronger mind than that. Have you?”
-
-“Yeah, that’s why I went crazy the first time. I was a barista in DC, and I would get a slight lightheadedness at exactly the same time every day. One day it happened and I could hear another voice reporting on one of my regulars.”
-
-“Did you ever figure out why they were watching? Who was the regular?”
-
-“He was a seemingly normal guy, but I didn’t know what he was until I saw him on the news 6 months ago pleading guilty to a murder.”
-
-“Shit… you should be glad you got his order right.”
-
-Travis laughs and is reminded why their freelance partnership works so well: Xiayla always has the best pulse on the room.
-
-Xiayla pulls out a vial, two hypodermic needles and proceeds with their walking routine.
-
-“Ready?” she asks Travis.
-
-He nods, “Yeah let’s go check on our lightskin baby.”
-
-“Shut the hell up.” She then stabs Travis directly in his femoral artery, and he chuckles as he leans back in the passenger seat.
