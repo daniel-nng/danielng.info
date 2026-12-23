@@ -48,7 +48,7 @@ test('home page links to every section', async ({ page, request }) => {
 });
 
 test('thoughts filter hides entries by year and type', async ({ page }) => {
-  await page.goto('/and-my-thoughts.html');
+  await page.goto('/and-thoughts.html');
   const panel = page.locator('#filterPanel');
   const fanex = page.locator('.thoughtsEntry', { hasText: 'fanEx' });
   const site = page.locator('.thoughtsEntry', { hasText: 'danielng.info: This Site' });
@@ -79,7 +79,7 @@ test('thoughts filter hides entries by year and type', async ({ page }) => {
 });
 
 test('blog post cards link to their full post', async ({ page, request }) => {
-  await page.goto('/and-my-thoughts.html');
+  await page.goto('/and-thoughts.html');
   const hrefs = await page.$$eval('.thoughtsEntry[data-type="post"] a', (as) => as.map((a) => (a as HTMLAnchorElement).href));
   expect(hrefs.length).toBeGreaterThan(0);
   for (const href of hrefs) {
@@ -90,7 +90,7 @@ test('blog post cards link to their full post', async ({ page, request }) => {
 for (const vp of viewports) {
   test(`thoughts filter icon sits left of the hamburger @ ${vp.name}`, async ({ page }) => {
     await page.setViewportSize({ width: vp.width, height: vp.height });
-    await page.goto('/and-my-thoughts.html');
+    await page.goto('/and-thoughts.html');
     const filter = (await page.locator('.filterToggle').boundingBox())!;
     const hamburger = (await page.locator('.hamburger').boundingBox())!;
     expect(filter.x + filter.width).toBeLessThanOrEqual(hamburger.x);
@@ -131,3 +131,10 @@ for (const name of ['li', 'ig', 'ss', 'gh', 'hf']) {
     expect(new URL(page.url()).search).toBe('');
   });
 }
+
+// The thoughts page moved from /and-my-thoughts.html; public/and-my-thoughts.html forwards old links.
+test('old /and-my-thoughts.html address forwards to /and-thoughts.html', async ({ page }) => {
+  await page.goto('/and-my-thoughts.html');
+  await page.waitForURL((url) => url.pathname === '/and-thoughts.html');
+  await expect(page.locator('.pageTitle')).toHaveText('and thoughts');
+});
