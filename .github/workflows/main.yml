@@ -30,6 +30,9 @@ jobs:
 
     - name: Build
       run: npm run build
+      env:
+        # Include projects marked devOnly (e.g. Mini Chicago) on the dev site only.
+        PUBLIC_SHOW_DEV_ONLY: 'true'
 
     - name: Check internal links
       run: npm run test:links
@@ -41,9 +44,10 @@ jobs:
         aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
         aws-region: us-east-1
 
-    # Only the build output is uploaded; --delete removes anything not in dist/.
+    # Only the build output is uploaded; --delete removes anything not in dist/,
+    # except minichicago/, which is uploaded separately from its own repo.
     - name: Sync build to Development S3
-      run: aws s3 sync dist/ s3://$DEV_BUCKET --delete
+      run: aws s3 sync dist/ s3://$DEV_BUCKET --delete --exclude "minichicago/*"
 
     - name: Invalidate CloudFront cache
       run: |

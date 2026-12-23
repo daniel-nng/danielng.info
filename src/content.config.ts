@@ -10,6 +10,8 @@ const projects = defineCollection({
     date: z.coerce.date(),
     image: z.string(),
     imageAlt: z.string(),
+    // Shown only on the dev site (the dev workflow builds with PUBLIC_SHOW_DEV_ONLY=true) and in `npm run dev`.
+    devOnly: z.boolean().default(false),
   }),
 });
 

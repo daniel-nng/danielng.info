@@ -6,7 +6,9 @@ import PostCard from '../components/PostCard.astro';
 import ThoughtsFilter from '../components/ThoughtsFilter.astro';
 import { getPublishedPosts } from '../lib/thoughts';
 
-const projects = await getCollection('projects');
+// devOnly projects appear on dev.danielng.info (see .github/workflows/main.yml) and in `npm run dev`, never on prod.
+const showDevOnly = import.meta.env.DEV || import.meta.env.PUBLIC_SHOW_DEV_ONLY === 'true';
+const projects = await getCollection('projects', ({ data }) => showDevOnly || !data.devOnly);
 const posts = await getPublishedPosts();
 
 // Projects and posts share one feed, newest first.
