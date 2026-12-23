@@ -19,7 +19,7 @@ const posts = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    // Shown under the title on the post page instead of the description (which stays on the card).
+    // Shown in place of the description, under the title on the post page and on its card.
     quote: z.string().optional(),
     date: z.coerce.date(),
     // Drafts render in `npm run dev` only and are left out of every build.
